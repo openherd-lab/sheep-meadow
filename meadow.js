@@ -1,4 +1,4 @@
-const LIBRARY = "https://cdn.jsdelivr.net/gh/openherd-lab/ascii-sheep@v1.0.1/sheep.js";
+const LIBRARY = "https://cdn.jsdelivr.net/gh/openherd-lab/ascii-sheep@v1.0.2/sheep.js";
 
 const meadow = document.getElementById("meadow");
 const controls = document.getElementById("controls");
