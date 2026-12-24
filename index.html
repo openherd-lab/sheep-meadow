@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheep meadow</title>
+<meta name="description" content="ASCII sheep, drawn by the ascii-sheep library.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐑</text></svg>">
+<style>
+  :root { color-scheme: light dark; --bg: light-dark(#e9f4dc, #16211a); --fg: light-dark(#1d2b1f, #e4efdf); --line: light-dark(#6f8f63, #58785a); }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; padding: 2rem 1rem; max-width: 44rem; background: var(--bg); color: var(--fg); font: 1rem/1.5 system-ui, sans-serif; }
+  h1 { margin: 0; }
+  pre { display: flex; align-items: end; justify-content: safe center; min-height: 17rem; margin: 1rem 0; padding: 1rem 0 0; overflow-x: auto; border-bottom: 3px solid var(--line); font: clamp(.65rem, 2.6vw, 1.1rem)/1.2 ui-monospace, Menlo, Consolas, monospace; }
+  form { display: grid; gap: 1rem; }
+  label { display: flex; align-items: center; gap: .75rem; }
+  input[type=text], input[type=range] { flex: 1; min-width: 0; }
+  input[type=text], button { padding: .5rem .75rem; border: 1px solid var(--line); border-radius: .4rem; background: transparent; color: inherit; font: inherit; }
+  input { accent-color: var(--line); }
+  button { cursor: pointer; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<h1>Sheep meadow</h1>
+<pre id="meadow" role="img" aria-label="A sheep drawn in ASCII">The sheep is on its way…</pre>
+<form id="controls">
+  <label>Says <input type="text" name="say" value="Baa!" maxlength="90" autocomplete="off"></label>
+  <label>Wool <input type="range" name="wool" min="8" max="40" value="16"></label>
+  <div class="row">
+    <label><input type="checkbox" name="right"> Faces right</label>
+    <label><input type="checkbox" name="asleep"> Asleep</label>
+    <button type="button" id="copy">Copy</button>
+  </div>
+</form>
+<p>Drawn by <a href="https://github.com/openherd-lab/ascii-sheep">ascii-sheep</a>. <a href="https://github.com/openherd-lab/sheep-meadow">This page's code</a>.</p>
+<script type="module" src="meadow.js"></script>
+</body>
+</html>
